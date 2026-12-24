@@ -1,22 +1,59 @@
-# Chat Loadouts
+# Chat Loadouts - Deep Rock Galactic mod for easy loadout change
 
-A Deep Rock Galactic mod: type a build in chat on the Space Rig and it is equipped.
+Type a build in chat on the Space Rig and it is equipped.
 
-![Reply in the game chat](release/screenshot.png)
+![Typing /b m1000 21222 hoverclock in chat equips the M1000 Classic with those upgrades and that overclock](release/screenshot.png)
 
 | Command | What it does |
 |---|---|
-| `/b warthog 21222 light` | Weapon, five upgrade digits (0 keeps a tier), overclock |
-| `/b warthog 21222 light, breach 21222` | Two weapons at once |
-| `/b karl` | Equips the karl.gg build in the clipboard (open its `karl.gg/preview` page, Ctrl+A, Ctrl+C) |
-| `/b copy` | Copies a teammate's primary and secondary weapon; `/b copy name` or `/b copy 2` picks one |
-| `/b list` | Weapon names of your class |
-| `/b` | Help |
+| `/b m1000 21222 hoverclock` | Equips the M1000 Classic with the upgrades 2-1-2-2-2 and the overclock Hoverclock |
+| `/b m1000 21222 hoverclock, boomstick 21222` | Does the same for two weapons at once |
+| `/b karl` | Equips a build copied from karl.gg ([steps](#equip-a-karlgg-build)) |
+| `/b copy` | Copies a teammate's primary and secondary weapon ([details](#copy-a-teammate)) |
+| `/b list` | Shows the weapon names of your class |
+| `/b` | Shows the help |
 
-- Names can be short (`light`, `lwm`), in English or in your game language. Weapons of your other classes work too.
+## How to write a build
+
+```
+/b  m1000   21222   hoverclock
+    weapon  |       overclock (optional)
+            one digit per upgrade tier, from tier 1 to tier 5
+```
+
+- **Weapon:** any part of its name. Weapons of your other classes work too.
+- **Digits:** 1 is the first upgrade of the tier, 2 the second, 3 the third. 0 means no change.
+- **Overclock:** any part of its name, or its initials (`hover`, or `lwm` for Light-Weight Magazines). Leave it out to keep the current one.
+- Names work in English and in your game language. If a name fits several things, you get a list and nothing is changed.
+
+## Good to know
+
 - It only equips what you own. It never buys or unlocks anything.
 - Client side only: nobody else needs the mod, and only you see the commands and replies.
 - The clipboard is read only on `/b karl`, and nothing is sent anywhere.
+
+## Equip a karl.gg build
+
+1. Open the build on karl.gg. The address must look like `karl.gg/preview/12345`. If it says `karl.gg/build/12345`, change `build` to `preview`.
+2. Click an empty spot on the page, then press **Ctrl+A** (select all) and **Ctrl+C** (copy). Detailed and Compact view both work.
+3. Go back to the game. On the Space Rig, open the chat, type `/b karl` and press Enter.
+4. The reply shows what was equipped, and what was skipped because you do not own it.
+
+Copy the whole page, not only its link: the mod does not go online, it reads the build from the copied text. It equips the primary
+and secondary weapon. Grenade, equipment and perks are left alone. You do not have to be playing the class of the build.
+
+## Copy a teammate
+
+- One teammate in the lobby: `/b copy` copies them right away.
+- Several teammates: `/b copy` changes nothing yet and shows everyone's number. Then type `/b copy 2`, or part of a name: `/b copy karl`.
+
+```
+Copy from whom?
+Type /b copy and a name or number:
+- 1: Karl_99
+- 2: Molly
+- 3: Bosco
+```
 
 ## Install
 

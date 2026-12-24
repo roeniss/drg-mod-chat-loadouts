@@ -449,7 +449,7 @@ void BuildEquip()
 		for (auto& Pair : Wide) { g.Set(T_("Args"), g.Call(T_(KSTR "Replace"), { { T_("SourceString"), g.Get(T_("Args")) }, { T_("From"), Pair[0] }, { T_("To"), Pair[1] } })); }
 		g.If(g.Call(T_(KML "BooleanOR"), { { T_("A"), Eq(g, g.Get(T_("Args")), T_("")) }, { T_("B"), Eq(g, g.Get(T_("Args")), T_("help")) } }), [&]
 		{
-			Say({ S(T_("== Chat Loadouts ==\n/b weapon digits overclock\n- One: /b warthog 21222 light\n- Two: /b warthog 21222 light, breach 21222\n- Digit 0 keeps that tier\n- Weapon names: /b list\n- Weapons of other classes work too\n- karl.gg: copy a karl.gg/preview page (Ctrl+A, Ctrl+C), then /b karl\n- Copy a teammate's weapons: /b copy name")) });
+			Say({ S(T_("== Chat Loadouts ==\n/b weapon digits overclock\n- One: /b warthog 21222 light\n- Two: /b warthog 21222 light, breach 21222\n- Digit 0 means no change\n- Weapon names: /b list\n- Weapons of other classes work too\n- karl.gg: copy a karl.gg/preview page (Ctrl+A, Ctrl+C), then /b karl\n- Copy a teammate's weapons: /b copy name")) });
 			Done();
 		});
 		g.If(Eq(g, g.Get(T_("Args")), T_("list")), [&]
