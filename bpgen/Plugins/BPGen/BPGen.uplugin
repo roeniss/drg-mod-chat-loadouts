@@ -1,0 +1,2 @@
+{ "FileVersion": 3, "Version": 1, "VersionName": "1.0", "FriendlyName": "BPGen", "Description": "Generates the Chat Builds blueprints. Editor only, never shipped.",
+  "Category": "Editor", "EnabledByDefault": true, "Modules": [ { "Name": "BPGen", "Type": "Editor", "LoadingPhase": "Default" } ] }

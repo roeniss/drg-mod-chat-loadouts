@@ -1,0 +1,12 @@
+# Only our own sources: everything else here is game data, saves, tools or build output.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/bpgen/
+!/release/
+!/tools/
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/

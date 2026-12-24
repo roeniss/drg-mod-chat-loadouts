@@ -1,0 +1,1 @@
+Type a build in chat on the Space Rig and it is equipped: /b warthog 21222 light. Also equips karl.gg builds from your clipboard and copies a teammate's weapons. Owned items only, client side.
