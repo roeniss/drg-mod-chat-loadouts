@@ -7,7 +7,7 @@ Type a build in chat on the Space Rig and it is equipped.
 | Command | What it does |
 |---|---|
 | `/b m1000 21222 hoverclock` | Equips the M1000 Classic with the upgrades 2-1-2-2-2 and the overclock Hoverclock |
-| `/b m1000 21222 hoverclock, boomstick 21222` | Does the same for two weapons at once |
+| `/b m1000 21222 hoverclock, boomstick 21222 jumbo` | Two weapons at once, separated by a comma. If you leave out the overclock, the current one stays |
 | `/b karl` | Equips a build copied from karl.gg ([steps](#equip-a-karlgg-build)) |
 | `/b copy` | Copies a teammate's primary and secondary weapon ([details](#copy-a-teammate)) |
 | `/b list` | Shows the weapon names of your class |
