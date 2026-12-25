@@ -57,8 +57,10 @@ Type /b copy and a name or number:
 
 ## Install
 
-The packed mod is `release/ChatLoadouts.zip`. To try it without mod.io, put `ChatLoadouts.pak` in
-`Deep Rock Galactic/FSD/Mods/ChatLoadouts/` and enable it in the game's mod menu. The game switches such local mods off at every start.
+Subscribe on [mod.io](https://mod.io/g/drg/m/chat-loadouts) and enable the mod in the game's mod menu.
+
+Without mod.io: download `ChatLoadouts.zip` from the [latest release](https://github.com/roeniss/drg-mod-chat-loadouts/releases/latest), put the
+`ChatLoadouts.pak` inside it in `Deep Rock Galactic/FSD/Mods/ChatLoadouts/` and enable it in the mod menu. The game switches such local mods off at every start.
 
 ## How it is built
 
